@@ -2,6 +2,14 @@
 
 Watches the Forgejo repository behind the session's git remote. It wakes the Claude Code session, with a prompt and a native notification, when an open PR is merged or closed, or when the reviewer posts a review or comment. It re-reads git on every poll, so it follows `/cd` and worktree moves. When a merged branch is checked out in a local worktree, it names that worktree.
 
+## Install
+In Claude Code:
+```
+/plugin marketplace add virgahyatt/claude-forgejo-watch
+/plugin install forgejo-watch@claude-forgejo-watch
+```
+Then put a Forgejo API token in `~/.forgejo-token` (or point `forgejo.tokenFile` at one) and set `forgejo.apiBase` as below.
+
 ## Setup (per repository, in git config)
 ```
 git config forgejo.apiBase   http://host:3300                # REQUIRED: repos without it are not watched

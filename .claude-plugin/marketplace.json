@@ -1,0 +1,14 @@
+{
+  "name": "claude-forgejo-watch",
+  "owner": {
+    "name": "virgahyatt"
+  },
+  "description": "forgejo-watch: a Claude Code mod that watches Forgejo PRs.",
+  "plugins": [
+    {
+      "name": "forgejo-watch",
+      "source": "./",
+      "description": "Wakes the session when a Forgejo PR merges or closes, or the reviewer comments."
+    }
+  ]
+}
