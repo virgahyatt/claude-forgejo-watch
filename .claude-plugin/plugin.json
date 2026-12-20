@@ -1,0 +1,5 @@
+{
+  "name": "forgejo-watch",
+  "version": "0.1.0",
+  "description": "Watches the Forgejo repo behind the session's git remote and wakes the session when a PR merges or closes, or the reviewer posts a review or comment."
+}
